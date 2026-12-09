@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pittsburgh Renegades Splash Report</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #d9d7d2;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            border-spacing: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            background: #d9d7d2;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+        }
+
+        .black {
+            background: #050505;
+            color: #ffffff;
+        }
+
+        .white {
+            background: #f6f6f4;
+            color: #111111;
+        }
+
+        .gold {
+            color: #d8ac2f;
+        }
+
+        .section-label {
+            font-size: 18px;
+            letter-spacing: 4px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #d8ac2f;
+        }
+
+        .headline {
+            font-size: 64px;
+            line-height: 0.95;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        .headline-gold {
+            color: #d8ac2f;
+        }
+
+        .headline-pitt-blue {
+            color: #003594;
+        }
+        .headline-pitt-gold {
+            color: #FFB81C
+        }
+
+        .big-black {
+            font-size: 48px;
+            line-height: 1;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .copy {
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        .restricted-image {
+            max-width: 100%;    /* Prevents the image from overflowing its container */
+            max-height: 600px;  /* Caps the maximum height */
+            width: auto;        /* Maintains aspect ratio */
+            height: auto;       /* Maintains aspect ratio */
+        }
+
+        .event-box {
+            background: #1a1a1a;
+            border-left: 6px solid #d8ac2f;
+            padding: 24px;
+            color: #ffffff;
+        }
+
+        .event-box-light {
+            background: #e4e2dc;
+            padding: 30px;
+        }
+
+        /* Wrapper gives the inline pin structural space without breaking the line text */
+        .map-pin-wrapper {
+            display: inline-block;
+            width: 16px;
+            height: 22px;
+            margin-right: 6px;
+            vertical-align: middle;
+            position: relative;
+        }
+
+        /* The actual shaped pin scaled down to match a 22px font size */
+        .map-pin {
+            width: 14px;
+            height: 14px;
+            border-radius: 50% 50% 50% 0;
+            background: #dc1111; 
+            position: absolute;
+            transform: rotate(-45deg);
+            top: 2px;
+            left: 1px;
+        }
+
+        /* The inner white dot inside the teardrop */
+        .map-pin::after {
+            content: '';
+            width: 6px;
+            height: 6px;
+            margin: 4px 0 0 4px;
+            background: #fff;
+            position: absolute;
+            border-radius: 50%;
+        }
+
+        .button {
+            display: inline-block;
+            background: #d8ac2f;
+            color: #000000 !important;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 20px 34px;
+        }
+
+        ul {
+            padding-left: 30px;
+            line-height: 1.9;
+        }
+
+        .footer {
+            color: #7a7a7a;
+            font-size: 16px;
+        }
+
+        @media only screen and (max-width:600px) {
+
+            .headline {
+                font-size: 42px !important;
+            }
+
+            .big-black {
+                font-size: 34px !important;
+            }
+
+            .copy {
+                font-size: 18px !important;
+                line-height: 1.6 !important;
+            }
+
+            .mobile-pad {
+                padding: 30px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div style="
+        display:none;
+        font-size:1px;
+        color:#ffffff;
+        line-height:1px;
+        max-height:0px;
+        max-width:0px;
+        opacity:0;
+        overflow:hidden;
+        mso-hide:all;
+    ">
+        Pitt Finishes 13 • Pitt Scrimmage Wednesday • Practice This Sunday Nov 15 • Tampa Fall Brawl This Week
+    </div>
+
+    <table role="presentation" width="100%" class="wrapper">
+        <tr>
+            <td align="center">
+
+                <table role="presentation" width="100%" class="container">
+
+                    <!-- HEADER -->
+
+                    <tr>
+                        <td class="black mobile-pad" style="padding:40px;">
+
+                            <table width="100%">
+                                <tr>
+
+
+                                    <td valign="middle">
+                                        <div
+                                            style="font-size:24px;font-weight:800;letter-spacing:4px;color:#d8ac2f;text-transform:uppercase;">
+                                            Splash Report
+                                        </div>
+
+                                    </td>
+
+                                    <td valign="top" align="right"
+                                        style="font-size:18px;letter-spacing:2px;font-weight:700;">
+                                        November 11, 2026
+                                    </td>
+
+                                </tr>
+                            </table>
+
+                            <div style="height:35px;"></div>
+
+                            <table>
+                                <tr valign="middle">
+                                    <td>
+                                        <img src="Banner Logo.png" class="restricted-image">
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="6" bgcolor="#d8ac2f"></td>
+                    </tr>
+
+                    <!-- HERO -->
+
+                    <tr>
+                        <td class="black mobile-pad" style="padding:60px;">
+
+                            <div class="section-label">
+                                THREE RIVERS. ONE TEAM.
+                            </div>
+
+                            <div style="height:25px;"></div>
+
+                            <h1 class="headline">
+                                Congratulations <br>
+                                <span class="headline-gold">PITT!</span>
+                            </h1>
+                            <div style="height:35px;"></div>
+
+                            <div class="copy">
+                                Following a weekend of blood, sweat, and thrillingly close games, the club finished ranked 13th in the nation.
+                                <div style="height:15px;"></div>
+                                Our own Renegades will be heading off to Tampa this weekend for the Fall Brawl, 
+                                but before that we will be having a scrimmage Wednesday night with Pitt.
+                                Anyone still around Sunday will be welcome to come to practice and have a friendly scrimmage of our own.
+                            </div>
+
+                        </td>
+                    </tr>
+
+                    <!-- SECTION 1 -->
+
+                    <tr>
+                        <td class="white mobile-pad" style="padding:60px;">
+
+                            <div class="section-label">
+                                01 / WEDNESDAY NIGHT POLO
+                            </div>
+
+                            <div style="height:20px;"></div>
+
+                            <div class="big-black">
+                                The Final
+                                <br>
+                                <span class="headline-gold">Countdown.</span>
+                            </div>
+
+                            <div style="height:30px;"></div>
+
+                            <div class="copy">
+                                
+                                See you this <strong>Wednesday, November 11</strong> for a scrimmage against <strong>Pitt</strong>.
+                                Come get one last cram session in before heading off to Tampa!
+                                <br>
+                            </div>
+
+                            <div style="height:30px;"></div>
+
+                            <div class="event-box">
+                                <div style="color:#d8ac2f;font-weight:800;font-size:16px;letter-spacing:2px;">
+                                    SCRIMMAGE AT TREES HALL
+                                </div>
+
+                                <div style="margin-top:10px;font-size:22px;">
+                                    Wednesday, November 11 • Warmup @ 7:45 PM • Game Time @ 8:00 PM
+                                    <br>
+                                    <!-- The map pin container -->
+                                    <span>&#128205;</span>
+                                    <a href="https://maps.app.goo.gl/E7V3VfRvj3cjnGeK7" style="color:#d8ac2f; text-decoration: none;">Allequippa St. &, Darragh St, Pittsburgh, PA 15213</a>
+                                </div>
+                            </div>
+
+                            <!-- <div style="height:35px;"></div> -->
+
+                        </td>
+                    </tr>
+
+                    <!-- SECTION 2 -->
+
+                    <tr>
+                        <td class="black mobile-pad" style="padding:60px;">
+
+                            <div class="section-label">
+                                02 / SUNDAY PRACTICE
+                            </div>
+
+                            <div style="height:20px;"></div>
+
+                            <h2 class="headline" style="font-size:56px;">
+                                SUNDAY, NOV 15 PRACTICE<br>
+                                <span class="headline-gold">For Those Who Remain.</span>
+                            </h2>
+
+                            <div style="height:30px;"></div>
+
+                            <div class="copy">
+                                For those of us who aren't traveling to the mosquito-infested swamps of Florida, practice is still on!
+                                Come hang out, get a workout in, and join us for a pint after.
+                            </div>
+
+                            <div style="height:30px;"></div>
+
+                            <div class="event-box">
+                                <div style="color:#d8ac2f;font-weight:800;letter-spacing:2px;">
+                                    SEE YOU AT CMU!
+                                </div>
+
+                                <div style="margin-top:10px;font-size:22px;">
+                                    Join us Sunday, November 8 • 7:00 PM
+                                    <br>
+                                     <span>&#128205;</span>
+                                    <a href="https://maps.app.goo.gl/KfVbgG8mhrCRyn1MA" style="color:#d8ac2f; text-decoration: none;">5032 Forbes Ave, Pittsburgh, PA 15213</a>
+                                </div>
+                            </div>
+
+                            <!-- <div style="height:35px;"></div> -->
+                        </td>
+                    </tr>
+
+                    <!-- SECTION 3 -->
+
+                    <tr>
+                        <td class="white mobile-pad" style="padding:60px;">
+
+                            <div class="section-label">
+                                03 / Men’s National Collegiate Club Championship
+                            </div>
+
+                            <div style="height:20px;"></div>
+
+                            <div class="big-black"> <span class="headline-pitt-blue">Shoutout</span> <span class="headline-pitt-gold">Panthers.</span>
+                            </div>
+                            <table>
+
+                            </table>
+                            <div style="height:25px;"></div>
+
+                            <div class="copy">
+                                It was a hard-fought weekend for our boys in blue and gold. The Panthers started off strong against #4 Alabama and were at one point up 10 - 6
+                                before Alabama rallied to take the game. 
+                                <div style="height:10px;"></div>
+                                For their second game, Pitt took on the Fighting Irish, #12 Notre Dame, and what followed was a neck-and-neck nail-biter where nary a goal went unanswered by the opposing team.
+                                <div style="height:10px;"></div>
+                                In their final game against Georgia Tech, the Panthers found their groove and kept the pressure up the entire game, holding on to a commanding lead.                                 
+                            </div>
+
+                            <div style="height:30px;"></div>
+
+                             <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#1a1a1a;">
+                                <tr>
+                                    <td style="padding:20px 24px;background-color:#050505;border-left:6px solid #d8ac2f;">
+                                        <span style="font-size:18px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:#d8ac2f;">
+                                            Results
+                                        </span>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="padding:0;">
+                                        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                                            <tr bgcolor="#262626">
+                                                <td style="padding:14px 16px;color:#d8ac2f;font-size:14px;font-weight:900;text-transform:uppercase;border-bottom:1px solid #444444;">
+                                                    Result
+                                                </td>
+                                                <td style="padding:14px 16px;color:#d8ac2f;font-size:14px;font-weight:900;text-transform:uppercase;border-bottom:1px solid #444444;">
+                                                    Matchup
+                                                </td>
+                                                <td align="center" style="padding:14px 16px;color:#d8ac2f;font-size:14px;font-weight:900;text-transform:uppercase;border-bottom:1px solid #444444;">
+                                                    Video
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td style="padding:16px;color:#d9534f;font-size:18px;font-weight:900;">
+                                                    L
+                                                </td>
+                                                <td style="padding:16px;color:#ffffff;font-size:18px;font-weight:700;border-bottom:1px solid #333333;">
+                                                    Alabama 12 - Pittsburgh 10
+                                                </td>
+                                                <td align="center" style="padding:16px;border-bottom:1px solid #333333;">
+                                                    <a href="https://cwpatv.com/w/cwpa-p1-1793989800" style="color:#d8ac2f;font-weight:700;text-decoration:none;">
+                                                        Watch
+                                                    </a>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td style="padding:16px;color:#d9534f;font-size:18px;font-weight:900;">
+                                                    L
+                                                </td>
+                                                <td style="padding:16px;color:#ffffff;font-size:18px;font-weight:700;border-bottom:1px solid #333333;">
+                                                    Notre Dame 9 - Pittsburgh 7
+                                                </td>
+                                                <td align="center" style="padding:16px;border-bottom:1px solid #333333;">
+                                                    <a href="https://cwpatv.com/w/cwpa-p1-1794010800" style="color:#d8ac2f;font-weight:700;text-decoration:none;">
+                                                        Watch
+                                                    </a>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td style="padding:16px;color:#d8ac2f;font-size:18px;font-weight:900;border-bottom:1px solid #333333;">
+                                                    W
+                                                </td>
+                                                <td style="padding:16px;color:#ffffff;font-size:18px;font-weight:700;">
+                                                    Pittsburgh 13 - Georgia Tech 8 
+                                                </td>
+                                                <td align="center" style="padding:16px;">
+                                                    <a href="https://cwpatv.com/w/cwpa-p1-1794105600" style="color:#d8ac2f;font-weight:700;text-decoration:none;">
+                                                        Watch
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- TAMPA FALL BRAWL ANNOUNCEMENT -->
+
+                    <tr>
+                        <td class="black mobile-pad" style="padding:60px;">
+
+                            <div class="section-label">
+                                04 / TAMPA FALL BRAWL
+                            </div>
+
+                            <div style="height:20px;"></div>
+
+                            <h2 class="headline" style="font-size:58px;">
+                                Answer the call<br>
+                                <span class="headline-gold">TAMPA FALL BRAWL.</span>
+                            </h2>
+
+                            <div style="height:30px;"></div>
+
+                            <div class="copy">
+
+                                The <strong>Tampa Fall Brawl</strong> begins this weekend,
+                                <strong>November 14–15</strong>!
+                                <br><br>
+
+                                The Yinzers are migrating south to take on the coastal elite and show Appalachia
+                                can <strong>compete</strong>!
+                                <br><br>
+
+                                Format and seeding can be found
+                                <a href="https://docs.google.com/spreadsheets/d/1xuq2k-OtsNCmtKdpv8k_FX2nfE9OU5VGFRltAN2xMAw/edit?gid=0#gid=0"
+                                    target="_blank"
+                                    style="color:#d8ac2f;font-weight:700;">here</a>.
+                                <br><br>
+
+                            </div>
+
+                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#1a1a1a;border:1px solid #333333;">
+                                <tr>
+                                    <td colspan="2" style="padding:18px 20px;background:#050505;color:#d8ac2f;font-size:18px;font-weight:900;letter-spacing:2px;text-transform:uppercase;">
+                                        Saturday Schedule
+                                    </td>
+                                </tr>
+
+                                <tr bgcolor="#262626">
+                                    <td style="padding:14px 16px;color:#d8ac2f;font-size:14px;font-weight:900;text-transform:uppercase;border-bottom:1px solid #444444;">
+                                        Game Start
+                                    </td>
+                                    <td style="padding:14px 16px;color:#d8ac2f;font-size:14px;font-weight:900;text-transform:uppercase;border-bottom:1px solid #444444;">
+                                        Opponent
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="padding:14px 20px;color:#d8ac2f;font-weight:900;border-bottom:1px solid #333333;">
+                                        11:15 AM
+                                    </td>
+                                    <td style="padding:14px 20px;color:#ffffff;font-weight:700;border-bottom:1px solid #333333;">
+                                        Longhorn
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td style="padding:14px 20px;color:#d8ac2f;font-weight:900;">
+                                        2:30 PM
+                                    </td>
+                                    <td style="padding:14px 20px;color:#ffffff;font-weight:700;">
+                                        Tampa Int
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div style="height:40px;"></div>
+
+                            <div class="copy">
+                                Sunday's game schedule will be determined by Saturday's results.
+                            </div>
+
+                            <div style="height:40px;"></div>
+
+                            <div class="event-box">
+                                <div style="color:#d8ac2f;font-weight:800;letter-spacing:2px;">
+                                    TAMPA FALL BRAWL • NOVEMBER 14–15
+                                </div>
+
+                                <div style="height:35px;"></div>
+
+                                <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                                    <tr>
+                                        <td bgcolor="#d8ac2f" style="border-radius:2px;">
+
+                                            <a href="#"
+                                            target="_blank"
+                                            style="
+                                            display:inline-block;
+                                            padding:20px 34px;
+                                            font-family:Arial,Helvetica,sans-serif;
+                                            font-size:20px;
+                                            font-weight:900;
+                                            color:#000000;
+                                            text-decoration:none;
+                                            text-transform:uppercase;
+                                            letter-spacing:1px;">
+                                            GET ON THE TAMPA ROSTER
+                                            </a>
+
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+
+                        </td>
+                    </tr>
+
+                    <!-- WEEKLY SWIM SET -->
+
+                    <!-- <tr>
+                        <td class="white mobile-pad" style="padding:60px;">
+
+                            <div class="section-label">
+                                05 / WEEKLY SWIM SET
+                            </div>
+
+                            <div style="height:20px;"></div>
+
+                            <div class="big-black">
+                                NO PRACTICE THIS WEEK MEANS THIS ONE'S ON YOU.
+                            </div>
+
+                            <div style="height:25px;"></div>
+
+                            <div class="copy">
+                                This week's workout we'll be looking to build our <strong>legs</strong> and hitting some short distance <strong>sprints</strong>.
+                                <br>Yes, I stole this from Bryant. Thanks, Bryant.
+                            </div>
+
+                            <div style="height:35px;"></div>
+
+                            <div class="event-box-light">
+
+                                <div
+                                    style="font-size:18px;letter-spacing:2px;font-weight:800;text-transform:uppercase;color:#6c7177;">
+                                   Swim Set • ~2,600 M/YDS
+                                </div>
+
+                                <div style="height:20px;"></div>
+
+                                <strong>Warmup — 500</strong>
+                                <ul>
+                                    <li>200 easy freestyle</li>
+                                    <li>6 × 50 alternate kick, pull, swim</li>
+                                </ul>
+
+                                <strong>Fun-Set — 500</strong>
+                                <ul>
+                                    <li>10 × 50 IM @ moderate pace</li>
+                                </ul>
+
+                                <strong>Locomotive — 1,000</strong><br>
+                                Do this 4 times total building 25 to 100 each time (intervals are recommended just push yourself).
+                                <ul>
+                                    <li>25 — :30</li> 
+                                    <li>50 — :50</li> 
+                                    <li>75 — 1:10</li> 
+                                    <li>100 — 1:30</li>
+                                </ul>
+                                
+                                <strong>Legwork — 400 </strong>
+                                
+                                <ul>
+                                    <li>4 x 25 — Egg Beater → Jumping Jack at the flags and mid point</li>
+                                    <li>2 x 50 — forward skull first 25 → head up second 25</li>
+                                    <li>2 x 50 — backwards skull first 25 → front lunge second 25</li>
+                                    <li>4 x 25 — lunge 90° → lateral-forward-lateral</li>
+                                </ul>
+
+                                <strong>Cooldown — 200</strong>
+                                <ul>
+                                    <li>Easy choice</li>
+                                </ul>
+
+                            </div>
+
+                            <div style="height:30px;"></div>
+
+                            <div class="copy">
+                                <strong>THE POINT</strong>
+                                <br><br>
+                                Explosiveness for better drives and break-aways. Stronger legs so we can get high in the water to make clean passes and power in our shots.
+                            </div>
+
+                        </td>
+                    </tr> -->
+
+                    <!-- FINAL CTA -->
+
+                    <tr>
+                        <td style="background:#ecebea;padding:60px;">
+
+                            <div class="section-label">
+                                YOUR WEEK = SORTED.
+                            </div>
+
+                            <div style="height:20px;"></div>
+
+                            <div class="big-black">
+                                RECAP.
+                            </div>
+
+                            <div style="height:25px;"></div>
+
+                            <div class="copy">
+
+                                <strong>WEDNESDAY:</strong> Scrimmage vs Pitt • Warmup @ 7:45 PM • Game Start @ 8:00 PM
+                                <br><br>
+                                <strong>SAT–SUN:</strong> TAMPA FALL BRAWL 2026
+                                <br><br>
+                                <strong>SUNDAY:</strong> Practice at CMU • Start @ 7:00 PM
+
+                            </div>
+
+                            <div style="height:35px;"></div>
+
+                            <a href="https://www.pittsburghwaterpolo.org/" class="button">
+                                PLAY SOME POLO
+                            </a>
+
+                        </td>
+                    </tr>
+
+                    <!-- FOOTER -->
+
+                    <tr>
+                        <td style="background:#f2f2f2;padding:50px;border-top:1px solid #d7d7d7;">
+
+                            <table width="100%">
+                                <tr>
+
+                                    <td>
+
+                                        <div
+                                            style="font-size:28px;font-weight:900;text-transform:uppercase;color:#09111c;">
+                                            Pittsburgh Renegades
+                                        </div>
+
+                                        <div
+                                            style="margin-top:10px;font-size:18px;color:#727272;text-transform:uppercase;">
+                                            Three Rivers. One Team.
+                                        </div>
+
+                                        <div style="margin-top:25px;">
+                                            <a href="mailto:renegadespolo@gmail.com" style="color:#6f6f6f;">
+                                                renegadespolo@gmail.com
+                                            </a>
+                                        </div>
+
+                                        <div style="margin-top:35px;" class="footer">
+                                            Pittsburgh Renegades Water Polo • 2026–27 Season
+                                        </div>
+
+                                    </td>
+
+                                    <td width="140" align="right">
+
+                                        <div style="font-size:72px;font-weight:900;color:#d8ac2f;">
+                                            50
+                                        </div>
+
+                                        <div style="color:#777777;letter-spacing:2px;text-transform:uppercase;">
+                                            Years
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
