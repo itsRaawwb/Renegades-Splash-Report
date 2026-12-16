@@ -44,8 +44,12 @@
             color: #d8ac2f;
         }
 
+        /* =======================
+        TYPOGRAPHY
+        ======================= */
+
         .section-label {
-            font-size: 18px;
+            font-size: 20px;
             letter-spacing: 4px;
             font-weight: 700;
             text-transform: uppercase;
@@ -60,9 +64,13 @@
             margin: 0;
         }
 
+        .headline-secondary {
+            font-size: 56px;
+        }
+
         .subheadline {
-            font-size: 18px;
-            line-height: 1.3;
+            font-size: 20px;
+            line-height: 1.4;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.15em;
@@ -77,8 +85,9 @@
         .headline-pitt-blue {
             color: #003594;
         }
+
         .headline-pitt-gold {
-            color: #FFB81C
+            color: #FFB81C;
         }
 
         .big-black {
@@ -89,16 +98,67 @@
         }
 
         .copy {
-            font-size: 20px;
-            line-height: 1.7;
+            font-size: 22px;
+            line-height: 1.75;
         }
 
-        .restricted-image {
-            max-width: 100%;    /* Prevents the image from overflowing its container */
-            max-height: 600px;  /* Caps the maximum height */
-            width: auto;        /* Maintains aspect ratio */
-            height: auto;       /* Maintains aspect ratio */
+        .event-details {
+            margin-top: 10px;
+            font-size: 22px;
+            line-height: 1.6;
         }
+
+        .footer {
+            color: #7a7a7a;
+            font-size: 18px;
+        }
+
+        /* =======================
+        IMAGES
+        ======================= */
+
+        .restricted-image {
+            max-width: 100%;
+            max-height: 600px;
+            width: auto;
+            height: auto;
+        }
+
+        .mobile-full {
+            width: 100%;
+        }
+
+        /* =======================
+        LAYOUT
+        ======================= */
+
+        .section-padding {
+            padding: 60px;
+        }
+
+        .spacer-15 {
+            height: 15px;
+        }
+
+        .spacer-20 {
+            height: 20px;
+        }
+
+        .spacer-25 {
+            height: 25px;
+        }
+
+        .spacer-30 {
+            height: 30px;
+        }
+
+        .spacer-35 {
+            height: 35px;
+        }
+
+        /* =======================
+        EVENTS
+        ======================= */
 
         .event-box {
             background: #1a1a1a;
@@ -112,38 +172,9 @@
             padding: 30px;
         }
 
-        /* Wrapper gives the inline pin structural space without breaking the line text */
-        .map-pin-wrapper {
-            display: inline-block;
-            width: 16px;
-            height: 22px;
-            margin-right: 6px;
-            vertical-align: middle;
-            position: relative;
-        }
-
-        /* The actual shaped pin scaled down to match a 22px font size */
-        .map-pin {
-            width: 14px;
-            height: 14px;
-            border-radius: 50% 50% 50% 0;
-            background: #dc1111; 
-            position: absolute;
-            transform: rotate(-45deg);
-            top: 2px;
-            left: 1px;
-        }
-
-        /* The inner white dot inside the teardrop */
-        .map-pin::after {
-            content: '';
-            width: 6px;
-            height: 6px;
-            margin: 4px 0 0 4px;
-            background: #fff;
-            position: absolute;
-            border-radius: 50%;
-        }
+        /* =======================
+        BUTTONS
+        ======================= */
 
         .button {
             display: inline-block;
@@ -157,33 +188,69 @@
             padding: 20px 34px;
         }
 
+        /* =======================
+        LISTS
+        ======================= */
+
         ul {
             padding-left: 30px;
             line-height: 1.9;
         }
 
-        .footer {
-            color: #7a7a7a;
-            font-size: 16px;
-        }
+        /* =======================
+        MOBILE
+        ======================= */
 
         @media only screen and (max-width:600px) {
 
+            .section-padding,
+            .mobile-pad {
+                padding: 35px !important;
+            }
+
             .headline {
+                font-size: 48px !important;
+                line-height: 1 !important;
+            }
+
+            .headline-secondary {
                 font-size: 42px !important;
             }
 
             .big-black {
-                font-size: 34px !important;
+                font-size: 40px !important;
+            }
+
+            .section-label {
+                font-size: 22px !important;
+                letter-spacing: 2px !important;
             }
 
             .copy {
-                font-size: 18px !important;
+                font-size: 24px !important;
+                line-height: 1.7 !important;
+            }
+
+            .event-details {
+                font-size: 26px !important;
                 line-height: 1.6 !important;
             }
 
-            .mobile-pad {
+            .button {
+                font-size: 22px !important;
+                padding: 22px 28px !important;
+            }
+
+            .event-box {
                 padding: 30px !important;
+            }
+
+            .mobile-full {
+                width: 100% !important;
+            }
+
+            .footer {
+                font-size: 20px !important;
             }
         }
     </style>
@@ -333,7 +400,7 @@
 
                             <div style="height:30px;"></div>
 
-                            <div class="black event-box">
+                            <div class="event-box">
                                 <div style="color:#d8ac2f;font-weight:800;letter-spacing:2px;">
                                     Party at Lola's
                                 </div>
