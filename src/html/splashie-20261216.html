@@ -25,7 +25,7 @@
 
         .container {
             width: 100%;
-            max-width: 800px;
+            max-width: auto;
             margin: 0 auto;
             background: #ffffff;
         }
@@ -49,7 +49,7 @@
         ======================= */
 
         .section-label {
-            font-size: 22px;
+            font-size: 24px;
             letter-spacing: 4px;
             font-weight: 700;
             text-transform: uppercase;
@@ -69,7 +69,7 @@
         }
 
         .subheadline {
-            font-size: 22px;
+            font-size: 24px;
             line-height: 1.4;
             font-weight: 700;
             text-transform: uppercase;
@@ -99,12 +99,23 @@
 
         .copy {
             font-size: 24px;
+            font-weight:400;
             line-height: 1.75;
+        }
+
+        .event-headline {
+            color:#d8ac2f;
+            margin-top: 10px;
+            font-size: 26px;
+            line-height: 1.6;
+            font-weight:800;
+            letter-spacing:2px;
         }
 
         .event-details {
             margin-top: 10px;
             font-size: 24px;
+            font-weight:400;
             line-height: 1.6;
         }
 
@@ -165,7 +176,8 @@
 
         .event-box-light {
             background: #e4e2dc;
-            padding: 30px;
+            border-left: 6px solid #d8ac2f;
+            padding: 24px;
         }
 
         /* =======================
@@ -197,7 +209,7 @@
         MOBILE
         ======================= */
 
-        @media only screen and (max-width:600px) {
+        /* @media only screen and (max-width:600px) {
 
             .container {
                 width: 100%;
@@ -224,8 +236,8 @@
             }
 
             .section-label {
-                font-size: 24px !important;
-                letter-spacing: 2px !important;
+                font-size: 26px !important;
+                letter-spacing: 4px !important;
             }
 
             .copy {
@@ -254,7 +266,7 @@
             .footer {
                 font-size: 20px !important;
             }
-        }
+        } */
     </style>
 </head>
 
@@ -316,7 +328,7 @@
                                                 alt="Renegades Splash"
                                                 border="0"
                                                 width="100%"
-                                                style="display:block; width:100%; max-width:800px; height:auto; border:0;"
+                                                style="display:block; width:100%; max-width:auto; height:auto; border:0;"
                                             >
                                         </a>
                                     </td>
@@ -402,8 +414,9 @@
 
                             <div class="spacer-30"></div>
 
-                            <div class="event-box">
-                                <div style="color:#d8ac2f;font-weight:800;letter-spacing:2px;">
+                            <div class="event-box-light">
+                                <!-- <div style="color:#d8ac2f;font-weight:800;letter-spacing:2px;"> -->
+                                    <div class="event-headline">
                                     Party at Lola's
                                 </div>
 
