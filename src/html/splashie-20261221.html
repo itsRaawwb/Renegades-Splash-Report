@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pittsburgh Renegades Splash Report</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #d9d7d2;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            border-spacing: 0;
+        }
+
+        .wrapper {
+            width: 100%;
+            background: #d9d7d2;
+        }
+
+        .container {
+            width: 100%;
+            max-width: auto;
+            margin: 0 auto;
+            background: #ffffff;
+        }
+
+        .black {
+            background: #050505;
+            color: #ffffff;
+        }
+
+        .white {
+            background: #f6f6f4;
+            color: #111111;
+        }
+
+        .gold {
+            color: #d8ac2f;
+        }
+
+        /* =======================
+        TYPOGRAPHY
+        ======================= */
+
+        .section-label {
+            font-size: 32px;
+            letter-spacing: 4px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #d8ac2f;
+        }
+
+        .headline {
+            font-size: 68px;
+            line-height: 0.95;
+            letter-spacing: 1px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        .headline-secondary {
+            font-size: 58px;
+        }
+
+        .subheadline {
+            font-size: 26px;
+            line-height: 1.4;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin: 16px 0 0;
+            opacity: 0.8;
+        }
+
+        .headline-gold {
+            color: #d8ac2f;
+        }
+
+        .headline-pitt-blue {
+            color: #003594;
+        }
+
+        .headline-pitt-gold {
+            color: #FFB81C;
+        }
+
+        .big-black {
+            font-size: 48px;
+            line-height: 1;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .copy {
+            font-size: 32px;
+            font-weight:400;
+            line-height: 1.75;
+        }
+
+        .event-headline {
+            color:#d8ac2f;
+            margin-top: 10px;
+            font-size: 32px;
+            line-height: 1.6;
+            font-weight:800;
+            letter-spacing:2px;
+        }
+
+        .event-details {
+            margin-top: 10px;
+            font-size: 26px;
+            font-weight:400;
+            line-height: 1.6;
+        }
+
+        .footer {
+            color: #7a7a7a;
+            font-size: 18px;
+        }
+
+        /* =======================
+        IMAGES
+        ======================= */
+
+        .restricted-image {
+            max-width: 100%;
+            max-height: 600px;
+            width: auto;
+            height: auto;
+        }
+
+        .mobile-full {
+            width: 100%;
+        }
+
+        /* =======================
+        LAYOUT
+        ======================= */
+
+        .section-padding {
+            padding: 60px;
+        }
+
+        .spacer-15 {
+            height: 15px;
+        }
+
+        .spacer-20 {
+            height: 20px;
+        }
+
+        .spacer-25 {
+            height: 25px;
+        }
+
+        .spacer-30 {
+            height: 30px;
+        }
+
+        /* =======================
+        EVENTS
+        ======================= */
+
+        .event-box {
+            background: #1a1a1a;
+            border-left: 6px solid #d8ac2f;
+            padding: 24px;
+            color: #ffffff;
+        }
+
+        .event-box-light {
+            background: #e4e2dc;
+            border-left: 6px solid #d8ac2f;
+            padding: 24px;
+        }
+        .event-box-light-alt {
+            background: #FAF8F5;
+            border-left: 6px solid #d8ac2f;
+            padding: 24px;
+        }
+        
+
+        /* =======================
+        BUTTONS
+        ======================= */
+
+        .button {
+            display: inline-block;
+            background: #d8ac2f;
+            color: #000000 !important;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 26px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 20px 34px;
+        }
+
+        /* =======================
+        LISTS
+        ======================= */
+
+        ul {
+            padding-left: 30px;
+            line-height: 1.9;
+        }
+
+        /* =======================
+        MOBILE
+        ======================= */
+
+        @media only screen and (max-width:600px) {
+
+            .container {
+                width: 100%;
+                max-width: 600px;
+                margin: 0 auto;
+            }
+
+            .section-padding,
+            .mobile-pad {
+                padding: 35px !important;
+            }
+
+            .headline {
+                font-size: 50px !important;
+                line-height: 1 !important;
+            }
+
+            .headline-secondary {
+                font-size: 44px !important;
+            }
+
+            .big-black {
+                font-size: 42px !important;
+            }
+
+            .section-label {
+                font-size: 26px !important;
+                letter-spacing: 4px !important;
+            }
+
+            .copy {
+                font-size: 45px !important;
+                line-height: 1.8 !important;
+            }
+
+            .event-details {
+                font-size: 26px !important;
+                line-height: 1.6 !important;
+            }
+
+            .button {
+                font-size: 24px !important;
+                padding: 22px 28px !important;
+            }
+
+            .event-box {
+                padding: 30px !important;
+            }
+
+            .mobile-full {
+                width: 100% !important;
+            }
+
+            .footer {
+                font-size: 20px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div style="
+        display:none;
+        font-size:1px;
+        color:#ffffff;
+        line-height:1px;
+        max-height:0px;
+        max-width:0px;
+        opacity:0;
+        overflow:hidden;
+        mso-hide:all;
+    ">
+        Webstore Last Call • Next Practice January 10
+    </div>
+
+    <table role="presentation" width="100%" class="wrapper">
+        <tr>
+            <td align="center">
+
+                <table role="presentation" width="100%" class="container">
+
+                    <!-- HEADER -->
+
+                    <tr>
+                        <td class="black section-padding">
+
+                            <table width="100%">
+                                <tr>
+
+
+                                    <td valign="middle">
+                                        <div
+                                            style="font-size:24px;font-weight:800;letter-spacing:4px;color:#d8ac2f;text-transform:uppercase;">
+                                            Splash Report
+                                        </div>
+
+                                    </td>
+
+                                    <td valign="top" align="right"
+                                        style="font-size:18px;letter-spacing:2px;font-weight:700;">
+                                        December 21, 2026
+                                    </td>
+
+                                </tr>
+                            </table>
+
+                            <div class="spacer-30"></div>
+
+                            <table align="center" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tr>
+                                    <td align="center" valign="middle">
+                                        <a href="https://www.pittsburghwaterpolo.org/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:block;">
+                                            <img
+                                                src="https://itsraawwb.github.io/Renegades-Splash-Report/resources/images/winter_banner.png"
+                                                alt="Renegades Splash"
+                                                border="0"
+                                                width="100%"
+                                                style="display:block; width:100%; max-width:auto; height:auto; border:0;"
+                                            >
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td height="6" bgcolor="#d8ac2f"></td>
+                    </tr>
+
+                    <!-- HERO -->
+
+                    <tr>
+                        <td class="black section-padding">
+
+                            <div class="section-label">
+                                Merch Store Last Call 🎄 Happy Holidays
+                            </div>
+
+                            <div class="spacer-20"></div>
+
+                            <h1 class="headline">
+                                HOLIDAY <span class="headline-gold">EDITION</span><br>
+                            </h1>
+
+                            <div class="spacer-30"></div>
+
+                            <div class="copy">
+
+                                <strong>Last call for merch!</strong> The Renegades Merch Store closes tonight, so be sure to snag your favorite gear before time runs out.
+                                <br>
+                                Thanks to everyone who celebrated another great year with us!
+                                
+                            </div>
+
+                        </td>
+                    </tr>
+
+                    <!-- SECTION 1 -->
+
+                    <tr>
+                        <td class="white section-padding">
+
+                            <div class="section-label">
+                                01 / Lookin' Good
+                            </div>
+
+                            <div class="spacer-20"></div>
+
+                            <h2 class="headline headline-secondary">
+                                MERCH STORE IS  <span class="headline-gold">OPEN</span>
+                            </h2>
+
+                            <div class="spacer-30"></div>
+
+                            <table class="mobile-full" align="center" width="40%">
+                                <tr>
+                                    <td align="center" valign="middle">
+                                        <a href="https://shieldsembroidery.tuosystems.com/stores/pghren2026" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:block;">
+                                            <img
+                                                src="https://itsraawwb.github.io/Renegades-Splash-Report/resources/images/webstore_winter_2026.png"
+                                                alt="Merch Store"
+                                                border="0"
+                                                width="100%"
+                                                style="display:block; width:80%; max-width:600px; height:auto; border:0;"
+                                            >
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div class="spacer-20"></div>
+
+                            <div class="copy">
+                                
+                                Last chance to grab your Renegades gear!<br>
+                                The store closes <strong>tonight, December 21</strong>.<br>
+                                All orders will be ready for pickup on <strong>January 11</strong>.
+
+                            </div>
+                            <div class="spacer-30"></div>
+
+                            <div style="text-align:center;">
+                                <a href="https://shieldsembroidery.tuosystems.com/stores/pghren2026"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="button">
+                                    SHOP RENEGADES GEAR
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- SECTION 2 -->
+
+                    <tr>
+                        <td class="black section-padding">
+
+                            <div class="section-label">
+                                02 / Happy Holidays
+                            </div>
+
+                            <div class="spacer-20"></div>
+
+                            <h2 class="headline headline-secondary">
+                                <span class="headline-gold">Thank You</span> For Celebrating With Us!
+                            </h2>
+
+                            <div class="spacer-20"></div>
+
+                            <!-- *************** -->
+                            <!-- INSTAGRAM EMBED -->
+                            <!-- *************** -->
+
+                            <table class="mobile-full" align="center" width="80%">
+                                <tr>
+                                    <td align="center" valign="middle">
+                                        <a href="https://www.instagram.com/p/DhLZGcZoDUy/?utm_source=ig_web_copy_link&hvrq=NTc4MTIwNjQ2YQ==" target="_blank" style="text-decoration: none;">
+                            
+                                                <img src="https://www.instagram.com/p/DhLZGcZoDUy/?utm_source=ig_web_copy_link&hvrq=NTc4MTIwNjQ2YQ==" alt="Renegades Holiday Party"
+                                                    width="150" style="
+                                                        display: block;
+                                                        width: 100%;
+                                                        max-width: 150px;
+                                                        height: auto;
+                                                        border: 0;
+                                                        margin-bottom: 12px;
+                                                    ">
+                                            </a>
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <div class="copy">
+
+                                <div class="spacer-20"></div>
+
+                                Thanks to everyone who came out to celebrate at this year's Renegades Holiday Party! 
+                                We couldn't think of a better way to wrap up another year of water polo and good company.
+
+                                <div class="spacer-15"></div>
+
+                                We'd also like to extend a special thank-you to <span class="gold">Max</span> and the staff at <strong>Lola's Eatery</strong> for hosting the festivities and <span class="gold">Ercan</span> at <strong>Angelia's Pizza</strong> for generously donating food. 
+                                We're grateful for their support and for everyone who helped make the evening a success!
+                                
+                            </div>
+                            
+                        </td>
+                    </tr>
+
+                    <!-- SECTION 4 -->
+
+                    <tr>
+                        <td class="white section-padding">
+
+                             <h2 class="headline headline-secondary">
+                                SUPPORT LOCAL, <span class="headline-gold">SPREAD THE CHEER!</span>
+                            </h2>
+
+                            <div class="spacer-20"></div>
+
+                            <div class="copy">
+
+                                The Renegades are fortunate to have members who give back to the club both in and out of the pool. 
+                                This holiday season, we'd like to return the favor by showing some love to the local businesses owned by members of our community. 
+                                Consider supporting these businesses by leaving a positive review and helping spread the word!
+
+                            </div>
+
+                            <!-- COMMUNITY BUSINESS SUPPORT SECTION -->
+
+                            <!-- <div class="event-box-light-alt"> -->
+                                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
+                                    style="border-collapse: collapse; margin: 20px 0;">
+                                    <tr>
+                            
+                                        <!-- BUSINESS 1 -->
+                                        <td width="33.33%" align="center" valign="top" style="padding: 10px 5px;">
+                                            <a href="https://search.google.com/local/writereview?placeid=ChIJjzk48mDzNIgRrWSmLUdNN3M"
+                                                target="_blank" style="text-decoration: none;">
+                            
+                                                <img src="https://static.spotapps.co/website_images/ab_websites/105060_website/logo.png"
+                                                    alt="Lola's Eatery" width="150" style="
+                                                                                display: block;
+                                                                                width: 100%;
+                                                                                max-width: 150px;
+                                                                                height: auto;
+                                                                                border: 0;
+                                                                                margin-bottom: 12px;
+                                                                            ">
+                                            </a>
+                                        </td>
+                            
+                                        <!-- BUSINESS 2 -->
+                                        <td width="33.33%" align="center" valign="top" style="padding: 10px 5px;">
+                                            <a href="https://search.google.com/local/writereview?placeid=ChIJtxhpN2xbNIgRrYv7iIxyD0w" target="_blank" style="text-decoration: none;">
+                            
+                                                <img src="https://www.angeliasonline.com/images/angelias-imperial.png" alt="Angelia's Pizza"
+                                                    width="150" style="
+                                                                        display: block;
+                                                                        width: 100%;
+                                                                        max-width: 150px;
+                                                                        height: auto;
+                                                                        border: 0;
+                                                                        margin-bottom: 12px;
+                                                                    ">
+                                            </a>
+                                        </td>
+                            
+                                        <!-- BUSINESS 3 -->
+                                        <td width="33.33%" align="center" valign="top" style="padding: 10px 5px;">
+                                            <a href="https://search.google.com/local/writereview?placeid=ChIJXW-RBd_zNIgRGIo1N_gF0WY" target="_blank" style="text-decoration: none;">
+                            
+                                                <img src="https://images.squarespace-cdn.com/content/v1/63d80e12a1aaf761ea83d714/2e9f01e7-1c6e-43a6-9251-bdf78aaf8b8e/LOGO-green.jpg?format=1500w"
+                                                    alt="VERGIL Architects LLC" width="150" style="
+                                                                        display: block;
+                                                                        width: 100%;
+                                                                        max-width: 150px;
+                                                                        height: auto;
+                                                                        border: 0;
+                                                                        margin-bottom: 12px;
+                                                                    ">
+                                            </a>
+                                        </td>
+                            
+                                    </tr>
+                                    <tr>
+                                        <!-- BUSINESS 1 -->
+                                        <td width="33.33%" align="center" valign="top" style="padding: 10px 5px;">
+                            
+                                            <a href="https://search.google.com/local/writereview?placeid=ChIJjzk48mDzNIgRrWSmLUdNN3M"
+                                                target="_blank" style="
+                                                                        display: inline-block;
+                                                                        background-color: #D4AF37;
+                                                                        color: #000000;
+                                                                        font-family: Arial, sans-serif;
+                                                                        font-size: 11px;
+                                                                        font-weight: bold;
+                                                                        text-decoration: none;
+                                                                        padding: 10px 12px;
+                                                                        border-radius: 4px;
+                                                                        ">
+                                                LEAVE A REVIEW
+                                            </a>
+                                        </td>
+                            
+                                        <!-- BUSINESS 2 -->
+                                        <td width="33.33%" align="center" valign="top" style="padding: 10px 5px;">
+                            
+                                            <a href="https://REVIEW-LINK-2" target="_blank" style="
+                                                                        display: inline-block;
+                                                                        background-color: #D4AF37;
+                                                                        color: #000000;
+                                                                        font-family: Arial, sans-serif;
+                                                                        font-size: 11px;
+                                                                        font-weight: bold;
+                                                                        text-decoration: none;
+                                                                        padding: 10px 12px;
+                                                                        border-radius: 4px;
+                                                                        ">
+                                                LEAVE A REVIEW
+                                            </a>
+                                        </td>
+                            
+                                        <!-- BUSINESS 3 -->
+                                        <td width="33.33%" align="center" valign="top" style="padding: 10px 5px;">
+                            
+                            
+                                            <a href="https://REVIEW-LINK-3" target="_blank" style="
+                                                                        display: inline-block;
+                                                                        background-color: #D4AF37;
+                                                                        color: #000000;
+                                                                        font-family: Arial, sans-serif;
+                                                                        font-size: 11px;
+                                                                        font-weight: bold;
+                                                                        text-decoration: none;
+                                                                        padding: 10px 12px;
+                                                                        border-radius: 4px;
+                                                                        ">
+                                                LEAVE A REVIEW
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            
+                            <!-- </div> -->
+                        </td>
+                    </tr>                    
+
+                    <tr>
+                        <td class="black section-padding">
+
+                            <div class="section-label">
+                                03 / WINTER SEASON
+                            </div>
+
+                            <div class="spacer-20"></div>
+
+                            <h2 class="headline headline-secondary">
+                                WE'LL BE <span class="headline-gold">BACK.</span>
+                            </h2>
+
+                            <div class="spacer-30"></div>
+
+                            <div class="copy">
+                                Sunday practices will be on hiatus until January 10. 
+
+                                <div class="spacer-15"></div>
+                                
+                                We look forward to being back in the pool with everyone when regular practices resume.
+                            </div>
+                            
+                        </td>
+                    </tr>
+
+                    <!-- FOOTER -->
+
+                    <tr>
+                        <td style="background:#f2f2f2;padding:50px;border-top:1px solid #d7d7d7;">
+
+                            <table width="100%">
+                                <tr>
+
+                                    <td>
+
+                                        <div class="big-black">
+                                            Pittsburgh Renegades
+                                        </div>
+
+                                        <div class="event-details">
+                                            Three Rivers. One Team.
+                                        </div>
+                                        <a href="https://www.pittsburghwaterpolo.org/" class="button">
+                                            PLAY SOME POLO
+                                        </a>
+
+                                        <div class="event-details">
+                                            <a href="mailto:renegadespolo@gmail.com" style="color:#6f6f6f;">
+                                                renegadespolo@gmail.com
+                                            </a>
+                                        </div>
+
+                                        <div class="event-details footer">
+                                            Pittsburgh Renegades Water Polo • 2026–27 Season
+                                        </div>
+
+                                    </td>
+
+                                    <td width="140" align="right">
+
+                                        <div style="font-size:72px;font-weight:900;color:#d8ac2f;">
+                                            50
+                                        </div>
+
+                                        <div style="color:#777777;letter-spacing:2px;text-transform:uppercase;">
+                                            Years
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+
+</html>
