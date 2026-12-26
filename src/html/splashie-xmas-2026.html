@@ -5,687 +5,582 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pittsburgh Renegades Splash Report</title>
-
     <style>
         body {
             margin: 0;
             padding: 0;
             background: #d9d7d2;
-            font-family: Arial, Helvetica, sans-serif;
+            font-family: Arial, Helvetica, sans-serif
         }
 
         table {
             border-spacing: 0;
+            border-collapse: collapse
         }
 
         .wrapper {
             width: 100%;
-            background: #d9d7d2;
+            background: #d9d7d2
         }
 
         .container {
             width: 100%;
-            max-width: auto;
+            max-width: 900px;
             margin: 0 auto;
-            background: #ffffff;
+            background: #fff
         }
 
         .black {
             background: #050505;
-            color: #ffffff;
-        }
-
-        .white {
-            background: #f6f6f4;
-            color: #111111;
+            color: #fff
         }
 
         .gold {
-            color: #d8ac2f;
+            color: #d8ac2f
         }
-        
 
-        /* =======================
-        TYPOGRAPHY
-        ======================= */
+        .section-padding {
+            padding: 50px 60px
+        }
 
         .section-label {
-            font-size: 32px;
-            letter-spacing: 4px;
+            font-size: 26px;
+            letter-spacing: 3px;
             font-weight: 700;
             text-transform: uppercase;
-            color: #d8ac2f;
+            color: #d8ac2f
         }
 
         .headline {
-            font-size: 68px;
-            line-height: 0.95;
-            letter-spacing: 1px;
+            font-size: 56px;
+            line-height: 1.05;
             font-weight: 900;
             text-transform: uppercase;
-            margin: 0;
-        }
-
-        .headline-secondary {
-            font-size: 58px;
-        }
-
-        .subheadline {
-            font-size: 26px;
-            line-height: 1.4;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            margin: 16px 0 0;
-            opacity: 0.8;
-        }
-
-        .headline-gold {
-            color: #d8ac2f;
-        }
-
-        .headline-pitt-blue {
-            color: #003594;
-        }
-
-        .headline-pitt-gold {
-            color: #FFB81C;
+            margin: 20px 0 0
         }
 
         .big-black {
-            font-size: 48px;
-            line-height: 1;
+            font-size: 36px;
             font-weight: 900;
-            text-transform: uppercase;
-        }
-
-        .copy {
-            font-size: 32px;
-            font-weight:400;
-            line-height: 1.75;
-        }
-
-        .event-headline {
-            color:#d8ac2f;
-            margin-top: 10px;
-            font-size: 32px;
-            line-height: 1.6;
-            font-weight:800;
-            letter-spacing:2px;
+            text-transform: uppercase
         }
 
         .event-details {
-            margin-top: 10px;
-            font-size: 26px;
-            font-weight:400;
+            font-size: 19px;
             line-height: 1.6;
+            margin-top: 12px
         }
-
-        .footer {
-            color: #7a7a7a;
-            font-size: 18px;
-        }
-
-        .poem-name {
-            color: #d8ac2f;
-            font-weight: 700;
-        }
-
-        .poem-emphasis {
-            font-weight: 700;
-            color: #ffffff;
-        }
-
-        /* =======================
-        IMAGES
-        ======================= */
-
-        .restricted-image {
-            max-width: 100%;
-            max-height: 600px;
-            width: auto;
-            height: auto;
-        }
-
-        .mobile-full {
-            width: 100%;
-        }
-
-        /* =======================
-        LAYOUT
-        ======================= */
-
-        .section-padding {
-            padding: 60px;
-        }
-
-        .spacer-15 {
-            height: 15px;
-        }
-
-        .spacer-20 {
-            height: 20px;
-        }
-
-        .spacer-25 {
-            height: 25px;
-        }
-
-        .spacer-30 {
-            height: 30px;
-        }
-
-        /* =======================
-        EVENTS
-        ======================= */
-
-        .event-box {
-            background: #1a1a1a;
-            border-left: 6px solid #d8ac2f;
-            padding: 24px;
-            color: #ffffff;
-        }
-
-        .event-box-light {
-            background: #e4e2dc;
-            border-left: 6px solid #d8ac2f;
-            padding: 24px;
-        }
-        .event-box-light-alt {
-            background: #FAF8F5;
-            border-left: 6px solid #d8ac2f;
-            padding: 24px;
-        }
-        
-
-        /* =======================
-        BUTTONS
-        ======================= */
 
         .button {
             display: inline-block;
             background: #d8ac2f;
-            color: #000000 !important;
+            color: #000 !important;
             text-decoration: none;
             font-weight: 900;
-            font-size: 26px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            padding: 20px 34px;
+            font-size: 20px;
+            padding: 17px 25px;
+            margin-top: 20px
         }
 
-        /* =======================
-        LISTS
-        ======================= */
-
-        ul {
-            padding-left: 30px;
-            line-height: 1.9;
+        .footer {
+            color: #777;
+            font-size: 15px
         }
-
-        /* =======================
-        MOBILE
-        ======================= */
 
         @media only screen and (max-width:600px) {
-
             .container {
-                width: 100%;
-                max-width: 600px;
-                margin: 0 auto;
+                width: 100% !important
             }
 
-            .section-padding,
-            .mobile-pad {
-                padding: 35px !important;
+            .section-padding {
+                padding: 30px 24px !important
+            }
+
+            .poem-stanza {
+                padding: 24px !important;
+                font-size: 19px !important;
+                line-height: 1.65 !important
             }
 
             .headline {
-                font-size: 50px !important;
-                line-height: 1 !important;
-            }
-
-            .headline-secondary {
-                font-size: 44px !important;
-            }
-
-            .big-black {
-                font-size: 42px !important;
+                font-size: 38px !important
             }
 
             .section-label {
-                font-size: 26px !important;
-                letter-spacing: 4px !important;
+                font-size: 19px !important
             }
 
-            .copy {
-                font-size: 45px !important;
-                line-height: 1.8 !important;
+            .big-black {
+                font-size: 27px !important
             }
 
-            .event-details {
-                font-size: 26px !important;
-                line-height: 1.6 !important;
+            .header-date {
+                font-size: 12px !important
             }
 
-            .button {
-                font-size: 24px !important;
-                padding: 22px 28px !important;
+            .footer-years {
+                width: 75px !important
             }
 
-            .event-box {
-                padding: 30px !important;
-            }
-
-            .mobile-full {
-                width: 100% !important;
-            }
-
-            .footer {
-                font-size: 20px !important;
+            .footer-years-number {
+                font-size: 42px !important
             }
         }
     </style>
 </head>
 
 <body>
-
-    <div style="
-        display:none;
-        font-size:1px;
-        color:#ffffff;
-        line-height:1px;
-        max-height:0px;
-        max-width:0px;
-        opacity:0;
-        overflow:hidden;
-        mso-hide:all;
-    ">
-        Webstore Last Call • Next Practice January 10
-    </div>
-
+    <div
+        style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">
+        A special holiday edition of the Splash Report</div>
     <table role="presentation" width="100%" class="wrapper">
         <tr>
             <td align="center">
-
                 <table role="presentation" width="100%" class="container">
-
-                    <!-- HEADER -->
-
                     <tr>
-                        <td class="black section-padding">
-
-                            <table width="100%">
+                        <td class="black section-padding" bgcolor="#050505"
+                            style="background:#050505;color:#fff;padding:50px 60px;">
+                            <table role="presentation" width="100%">
                                 <tr>
-
-
-                                    <td valign="middle">
-                                        <div
-                                            style="font-size:24px;font-weight:800;letter-spacing:4px;color:#d8ac2f;text-transform:uppercase;">
-                                            Splash Report
-                                        </div>
-
-                                    </td>
-
-                                    <td valign="top" align="right"
-                                        style="font-size:18px;letter-spacing:2px;font-weight:700;">
-                                        December 21, 2026
-                                    </td>
-
+                                    <td
+                                        style="font-size:21px;font-weight:800;letter-spacing:3px;color:#d8ac2f;text-transform:uppercase;">
+                                        Splash Report</td>
+                                    <td class="header-date" align="right"
+                                        style="font-size:15px;letter-spacing:1px;font-weight:700;color:#fff;">December
+                                        21, 2026</td>
                                 </tr>
                             </table>
-
-                            <div class="spacer-30"></div>
-
-                            <table align="center" width="100%" border="0" cellspacing="0" cellpadding="0">
-                                <tr>
-                                    <td align="center" valign="middle">
-                                        <a href="https://www.pittsburghwaterpolo.org/" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:block;">
-                                            <img
-                                                src="https://itsraawwb.github.io/Renegades-Splash-Report/resources/images/winter_banner.png"
-                                                alt="Renegades Splash"
-                                                border="0"
-                                                width="100%"
-                                                style="display:block; width:100%; max-width:auto; height:auto; border:0;"
-                                            >
-                                        </a>
-                                    </td>
-                                </tr>
-                            </table>
-
+                            <div style="height:28px;"></div><a href="https://www.pittsburghwaterpolo.org/"
+                                style="text-decoration:none;"><img
+                                    src="https://itsraawwb.github.io/Renegades-Splash-Report/resources/images/winter_banner.png"
+                                    alt="Renegades Splash" width="780"
+                                    style="display:block;width:100%;height:auto;border:0;"></a>
                         </td>
                     </tr>
-
                     <tr>
-                        <td height="6" bgcolor="#d8ac2f"></td>
+                        <td bgcolor="#d8ac2f" height="6" style="background:#d8ac2f;font-size:0;line-height:0;">&nbsp;
+                        </td>
                     </tr>
-
-                    <!-- HERO -->
-
                     <tr>
-                        <td class="black section-padding">
-
-                            <div class="section-label">
-                               🎄Special Holiday Edition🎄
-                            </div>
-
-                            <div class="spacer-20"></div>
-
-                            <h1 class="headline">
-                                The Gensh Who <span class="headline-gold">Loved Water Polo</span><br>
-                            </h1>
-
-                            <div class="spacer-30"></div>
-
-                            <table class="mobile-full" align="center" width="40%">
+                        <td class="black section-padding" bgcolor="#050505"
+                            style="background:#050505;color:#fff;padding:50px 60px;">
+                            <div class="section-label">🎄Special Holiday Edition🎄</div>
+                            <h1 class="headline">The Gensh Who <span class="gold" style="color:#d8ac2f;">Loved Water
+                                    Polo</span></h1>
+                            <div style="height:30px;"></div>
+                            <div align="center"><img
+                                    src="https://itsraawwb.github.io/Renegades-Splash-Report/resources/images/the_gensh.png"
+                                    alt="The Gensh" width="360"
+                                    style="display:block;width:65%;max-width:360px;height:auto;border:0;"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            Every water polo player down in Pittsburgh thought polo was sorta fun<br>But the <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Gensh</span> who lived just
+                            west of Pittsburgh loved polo a ton!</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            After moving back to Pittsburgh <span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Gensh</span> tried his very best,<br>to find some
+                            good players from the East and the West.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            He searched high and low for players with souls.<br>Who played with guts, who loved to score
+                            goals.<br>But the <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Gensh</span> couldn’t find many players. It made
+                            him feel sad.<br>The few players he found weren’t any good. They were actually quite bad.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            These players could swim, these players were fast.<br>They could certainly shoot and they
+                            looked built to last.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            But they weren’t any fun. They didn’t have heart.<br>From the start <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Gensh</span> could tell they weren’t polo smart.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            So he went looking for players who just wanted to play.<br>Who’d play in the night. Who’d
+                            play in the day.<br>Who’d play in the rain. Who’d play in the sun.<br>Who’d play to win and
+                            play to have fun.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            Who countered like crazy. Who set perfect wings.<br>Who made great passes and did perfect
+                            things.<br>Who fronted and stunted and made back-door picks.<br>Who even made perfect passes
+                            on man up from the one to the six.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            So <span class="poem-name" style="color:#80600a;font-weight:700;">Gensh</span> started
+                            looking. He looked near and far.<br>He searched in the pools. He searched every bar.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And wouldn’t you know in that very last bar,<br>in that bar he found a stud named <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Hilty</span>, a tough lefty, a
+                            star.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            From there they went looking to find some others.<br>Smart polo players. Polo sisters and
+                            polo brothers.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Steve</span> said, “Let’s
+                            search hospitals, colleges, homes for old moms and old pops.<br>Cybersecurity companies,
+                            restaurants, car dealerships and pizza shops.”</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            So sure enough they started to find, players of every shape and every kind.<br>Players from
+                            every part of the globe, some were young and some were old.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            They found <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Bryant</span> and
+                            <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Addie</span> and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Joie</span> and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Claire</span>,<br>and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Nico</span> and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Giulio</span>, a most unusual
+                            pair.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            A Russian, a Turk, an Aussie, and a Serb with his son.<br>They all loved playing polo, and
+                            like <span class="poem-name" style="color:#80600a;font-weight:700;">Gensh</span>, they loved
+                            it a ton!</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            They found <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Lucas</span> and
+                            <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Ernest</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Max</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Olivia</span>, and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Hayden</span>,<br><span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Jorge</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Claudia</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Haley</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Will</span> and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Caden</span>.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And new players like <span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Graham</span> who just wanted one more
+                            turn,<br>to ask how to best shoot the ball, he just wanted to learn.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Digo</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Pav</span>, and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Sarah</span>, <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Rob</span> and <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Rachel</span> from the
+                            West,<br>all players who wanted to be put to the test.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            They even searched a couple of homes for those who are very old.<br>They were stunned to
+                            find that was the place they actually struck gold.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            There he was in all his glory.<br>A man who could spin a great old polo story.<br>A guy who
+                            in the pool commits tons of sins.<br>Of course it was our guy who had played forever, our
+                            Ironman <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Kinz</span>.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And with <span class="poem-name" style="color:#80600a;font-weight:700;">Kinz</span> came
+                            <span class="poem-name" style="color:#80600a;font-weight:700;">Kinz</span> Jr. and our
+                            photographer <span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Pam</span>.<br>And just down the hall was a guy
+                            who looked like he swam.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            This guy they found, this guy down the hall,<br>was bouncing a polo ball off the floor and
+                            the wall.<br>He called himself <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Jamie</span> and said he would play<br>but when
+                            he got in the water you’d have to tell him which way.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And those guys they found from distant lands.<br>Who had pretty strong legs and really good
+                            hands.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            One of them named <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">David</span> shoots from 6 meters or sometimes
+                            10,<br>and if he ever gets the rebound he’ll shoot it again.<br><span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Ercan</span> sits up top with a sniper’s
+                            shot<br>and when he misses he gets really, really hot.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And <span class="poem-name" style="color:#80600a;font-weight:700;">Michael</span> the
+                            Aussie, you hear his constant chatter<br>whether he’s driving, setting hole or sitting on
+                            the bench,<br>it really doesn’t matter.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Nikola</span> brought polo
+                            brilliance as a player/coach to every part of the game<br>and though <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Filip</span> is much younger, he brought all of
+                            the same.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            So they would start the season with several in goal.<br>A couple of drivers and three or
+                            four who set hole.<br>Our shooters shoot hard, our goalies’ arms ache.<br>They ached and
+                            they ached and they started to break.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            We lost <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Maddie</span> to a
+                            fracture and <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Mikey</span> to
+                            school.<br>We lost <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Dance</span> in the spring but thank God <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Kiean</span> never left the
+                            pool.<br>And <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Samantha</span>
+                            showed up and decided to play,<br>even after <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Bryant</span> nailed her pointblank in the face,
+                            she decided to stay.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            Our drivers drive whether it makes sense or not.<br>When others just sit, these guys give
+                            all they’ve got.<br><span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Max</span> drives weak side and strong side and
+                            sometimes right to the goal.<br>And <span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Lucas</span> will drive so hard to draw a kickout
+                            and sometimes ends up in the hole.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            Our hole sets are animals, right-handed and lefty.<br>A burly guy named <span
+                                class="poem-name" style="color:#d8ac2f;font-weight:700;">Josh</span> who now is quite
+                            hefty.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#80600a;font-weight:700;">Hilty</span> and <span
+                                class="poem-name" style="color:#80600a;font-weight:700;">Caden</span> love to mix it up
+                            at set.<br>They haven’t met a defender they couldn’t turn yet.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            At times <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Hilty</span> seems
+                            covered till he gives you that look with his eyes.<br>Then you know he’s got his defender’s
+                            suit or wrist, no matter the size.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            You know when <span class="poem-name" style="color:#80600a;font-weight:700;">Steve</span>
+                            has him and he’s giving his all.<br>His wide eyes are screaming “just give me that damn
+                            ball!”<br>But when the pass isn’t quite there he just puts his head down<br>and swims down
+                            the pool with barely a frown.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            They ended up with more lefties than a usual team.<br>And when they’re all in the pool it
+                            seems like a dream.<br>When there’s four of them playing on a 6-on-5.<br>The ball moves so
+                            fast, like bees in a hive.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#80600a;font-weight:700;">Hayden</span>, <span
+                                class="poem-name" style="color:#80600a;font-weight:700;">Nico</span>, <span
+                                class="poem-name" style="color:#80600a;font-weight:700;">Hilty</span>, and <span
+                                class="poem-name" style="color:#80600a;font-weight:700;">Ernest</span> all want the ball
+                            in their hands,<br>and <span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Ernest</span> will definitely shoot if his
+                            girlfriend is in the stands.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And <span class="poem-name" style="color:#d8ac2f;font-weight:700;">Claire</span>, she
+                            sometimes swears like a sailor from the bench.<br>At a practice once she even got a yellow
+                            card from the <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Gensh</span>.<br>At times she kinda sounds like a
+                            brute,<br>but she’s actually quite harmless and she’s just so darn cute.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#80600a;font-weight:700;">Addie</span>’s so talented in
+                            and out of the pool with skills galore,<br>The Renegades board always asks her to do so much
+                            more.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            We have several great players who give of their time<br>to coach local teams some without
+                            earning a dime.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <span class="poem-name" style="color:#80600a;font-weight:700;">Hayden</span> at Pitt, of
+                            course <span class="poem-name" style="color:#80600a;font-weight:700;">Nikola</span> at
+                            W&amp;J,<br>here’s hoping someone (<span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Rob</span>) will take the reins at CMU and show
+                            them how to play.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            To have all these teams connected with the Renegades is so incredibly cool.<br>Especially
+                            when we all come together and play in the same pool.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            And the <span class="poem-name" style="color:#80600a;font-weight:700;">Gensh</span> even
+                            found a girlfriend named <span class="poem-name"
+                                style="color:#80600a;font-weight:700;">Annie</span><br>and he thinks she’s a ten out of
+                            ten.<br>She always asks him, “Are you going to water polo practice again?”</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            So by the end of the season the <span class="poem-name"
+                                style="color:#d8ac2f;font-weight:700;">Gensh</span> knew they could play.<br>He threw
+                            the ball in at practice and his sadness suddenly went away.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <strong>Oh man could they play.<br>Oh man could they fight.<br>They loved to play
+                                hard.<br>They loved to play tight.</strong></td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            They set perfect wings. They made perfect passes.<br>They made the teams they played against
+                            look like schmucks, and dumbasses.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            To play like a Renegade you must be unique.<br>Unique isn’t always a big strong physique.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            It mostly takes brains, strong legs and being aware,<br>of all your teammates in the pool
+                            over here and over there.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            What makes this team great though is not your strong arms<br>and it’s not your great
+                            saves.<br>It’s not your great legs or surfing through all those waves.<br>It’s not all those
+                            great passes and setting perfect wings.<br>Or those counterattacks or any of those things.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <strong>What really sets this team apart<br>is your love for this game deep in your
+                                heart.</strong><br>But that’s only part of what makes this team fun,<br>you’ve become
+                            one big family that welcomes everyone.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            Whether you make lots of bad passes or always get burned,<br>get kicked out a lot or always
+                            get turned.<br>Complain about the refereeing or are always last in the pool.<br>As long as
+                            you come to play is what makes it all cool.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#050505"
+                            style="background:#050505;color:#ffffff;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            So during this holiday season, this season of love,<br>know that you are all blessed, you
+                            are blessed from above.<br>You have a Renegades family that’ll always be here,<br>to drive
+                            you to practice and buy you a beer.</td>
+                    </tr>
+                    <tr>
+                        <td class="poem-stanza" bgcolor="#f6f6f4"
+                            style="background:#f6f6f4;color:#111111;padding:32px 60px;font-size:24px;line-height:1.65;overflow-wrap:break-word;">
+                            <strong style="color:#d8ac2f;font-size:1.25em;">Merry Christmas!</strong></td>
+                    </tr>
+                    <tr>
+                        <td bgcolor="#f2f2f2"
+                            style="background:#f2f2f2;padding:40px 35px;border-top:1px solid #d7d7d7;">
+                            <table role="presentation" width="100%">
                                 <tr>
-                                    <td align="center" valign="middle">
-                                        <img
-                                            src="https://itsraawwb.github.io/Renegades-Splash-Report/resources/images/the_gensh.png"
-                                            alt="The Gensh"
-                                            border="0"
-                                            width="100%"
-                                            style="display:block; width:80%; max-width:600px; height:auto; border:0;"
-                                        >
+                                    <td valign="top">
+                                        <div class="big-black">Pittsburgh Renegades</div>
+                                        <div class="event-details">Three Rivers. One Team.</div><a
+                                            href="https://www.pittsburghwaterpolo.org/" class="button"
+                                            style="display:inline-block;background:#d8ac2f;color:#000;text-decoration:none;font-weight:900;padding:17px 25px;">PLAY
+                                            SOME POLO</a>
+                                        <div class="event-details"><a href="mailto:renegadespolo@gmail.com"
+                                                style="color:#6f6f6f;">renegadespolo@gmail.com</a></div>
+                                        <div class="event-details footer">Pittsburgh Renegades Water Polo • 2026–27
+                                            Season</div>
+                                    </td>
+                                    <td class="footer-years" width="105" align="right" valign="top">
+                                        <div class="footer-years-number"
+                                            style="font-size:65px;font-weight:900;color:#d8ac2f;">50</div>
+                                        <div style="color:#777;letter-spacing:2px;text-transform:uppercase;">Years</div>
                                     </td>
                                 </tr>
                             </table>
-
-                            <div class="spacer-30"></div>
-
-                            <div class="copy">
-
-                                Every water polo player down in Pittsburgh thought polo was sorta fun<br>
-                                But the <span class="poem-name">Gensh</span> who lived just west of Pittsburgh loved polo a ton!<br><br>
-
-                                After moving back to Pittsburgh <span class="poem-name">Gensh</span> tried his very best,<br>
-                                to find some good players from the East and the West.<br><br>
-
-                                He searched high and low for players with souls.<br>
-                                Who played with guts, who loved to score goals.<br>
-                                But the <span class="poem-name">Gensh</span> couldn’t find many players. It made him feel sad.<br>
-                                The few players he found weren’t any good. They were actually quite bad.<br><br>
-
-                                These players could swim, these players were fast.<br>
-                                They could certainly shoot and they looked built to last.<br><br>
-
-                                But they weren’t any fun. They didn’t have heart.<br>
-                                From the start <span class="poem-name">Gensh</span> could tell they weren’t polo smart.<br><br>
-
-                                So he went looking for players who just wanted to play.<br>
-                                Who’d play in the night. Who’d play in the day.<br>
-                                Who’d play in the rain. Who’d play in the sun.<br>
-                                Who’d play to win and play to have fun.<br><br>
-
-                                Who countered like crazy. Who set perfect wings.<br>
-                                Who made great passes and did perfect things.<br>
-                                Who fronted and stunted and made back-door picks.<br>
-                                Who even made perfect passes on man up from the one to the six.<br><br>
-
-                                So <span class="poem-name">Gensh</span> started looking. He looked near and far.<br>
-                                He searched in the pools. He searched every bar.<br><br>
-
-                                And wouldn’t you know in that very last bar,<br>
-                                in that bar he found a stud named <span class="poem-name">Hilty</span>, a tough lefty, a star.<br><br>
-
-                                From there they went looking to find some others.<br>
-                                Smart polo players. Polo sisters and polo brothers.<br><br>
-
-                                <span class="poem-name">Steve</span> said, “Let’s search hospitals, colleges, homes for old moms and old pops.<br>
-                                Cybersecurity companies, restaurants, car dealerships and pizza shops.”<br><br>
-
-                                So sure enough they started to find, players of every shape and every kind.<br>
-                                Players from every part of the globe, some were young and some were old.<br><br>
-
-                                They found <span class="poem-name">Bryant</span> and <span class="poem-name">Addie</span>
-                                and <span class="poem-name">Joie</span> and <span class="poem-name">Claire</span>,<br>
-                                and <span class="poem-name">Nico</span> and <span class="poem-name">Giulio</span>,
-                                a most unusual pair.<br><br>
-
-                                A Russian, a Turk, an Aussie, and a Serb with his son.<br>
-                                They all loved playing polo, and like <span class="poem-name">Gensh</span>,
-                                they loved it a ton!<br><br>
-
-                                They found <span class="poem-name">Lucas</span> and <span class="poem-name">Ernest</span>,
-                                <span class="poem-name">Max</span>, <span class="poem-name">Olivia</span>,
-                                and <span class="poem-name">Hayden</span>,<br>
-                                <span class="poem-name">Jorge</span>, <span class="poem-name">Claudia</span>,
-                                <span class="poem-name">Haley</span>, <span class="poem-name">Will</span>
-                                and <span class="poem-name">Caden</span>.<br><br>
-
-                                And new players like <span class="poem-name">Graham</span> who just wanted one more turn,<br>
-                                to ask how to best shoot the ball, he just wanted to learn.<br><br>
-
-                                <span class="poem-name">Digo</span>, <span class="poem-name">Pav</span>,
-                                and <span class="poem-name">Sarah</span>,
-                                <span class="poem-name">Rob</span> and <span class="poem-name">Rachel</span>
-                                from the West,<br>
-                                all players who wanted to be put to the test.<br><br>
-
-                                They even searched a couple of homes for those who are very old.<br>
-                                They were stunned to find that was the place they actually struck gold.<br><br>
-
-                                There he was in all his glory.<br>
-                                A man who could spin a great old polo story.<br>
-                                A guy who in the pool commits tons of sins.<br>
-                                Of course it was our guy who had played forever,
-                                our <span class="poem-name">Ironman Kinz</span>.<br><br>
-
-                                And with <span class="poem-name">Kinz</span> came
-                                <span class="poem-name">Kinz Jr.</span> and our photographer
-                                <span class="poem-name">Pam</span>.<br>
-                                And just down the hall was a guy who looked like he swam.<br><br>
-
-                                This guy they found, this guy down the hall,<br>
-                                was bouncing a polo ball off the floor and the wall.<br>
-                                He called himself <span class="poem-name">Jamie</span> and said he would play<br>
-                                but when he got in the water you’d have to tell him which way.<br><br>
-
-                                And those guys they found from distant lands.<br>
-                                Who had pretty strong legs and really good hands.<br><br>
-
-                                One of them named <span class="poem-name">David</span> shoots from 6 meters or sometimes 10,<br>
-                                and if he ever gets the rebound he’ll shoot it again.<br>
-                                <span class="poem-name">Ercan</span> sits up top with a sniper’s shot<br>
-                                and when he misses he gets really, really hot.<br><br>
-
-                                And <span class="poem-name">Michael</span> the Aussie, you hear his constant chatter<br>
-                                whether he’s driving, setting hole or sitting on the bench,<br>
-                                it really doesn’t matter.<br><br>
-
-                                <span class="poem-name">Nikola</span> brought polo brilliance as a player/coach
-                                to every part of the game<br>
-                                and though <span class="poem-name">Filip</span> is much younger,
-                                he brought all of the same.<br><br>
-
-                                So they would start the season with several in goal.<br>
-                                A couple of drivers and three or four who set hole.<br>
-                                Our shooters shoot hard, our goalies’ arms ache.<br>
-                                They ached and they ached and they started to break.<br><br>
-
-                                We lost <span class="poem-name">Maddie</span> to a fracture
-                                and <span class="poem-name">Mikey</span> to school.<br>
-                                We lost <span class="poem-name">Dance</span> in the spring
-                                but thank God <span class="poem-name">Kiean</span> never left the pool.<br>
-                                And <span class="poem-name">Samantha</span> showed up and decided to play,<br>
-                                even after <span class="poem-name">Bryant</span> nailed her pointblank in the face,
-                                she decided to stay.<br><br>
-
-                                Our drivers drive whether it makes sense or not.<br>
-                                When others just sit, these guys give all they’ve got.<br>
-                                <span class="poem-name">Max</span> drives weak side and strong side
-                                and sometimes right to the goal.<br>
-                                And <span class="poem-name">Lucas</span> will drive so hard to draw a kickout
-                                and sometimes ends up in the hole.<br><br>
-
-                                Our hole sets are animals, right-handed and lefty.<br>
-                                A burly guy named <span class="poem-name">Josh</span> who now is quite hefty.<br><br>
-
-                                <span class="poem-name">Hilty</span> and <span class="poem-name">Caden</span>
-                                love to mix it up at set.<br>
-                                They haven’t met a defender they couldn’t turn yet.<br><br>
-
-                                At times <span class="poem-name">Hilty</span> seems covered
-                                till he gives you that look with his eyes.<br>
-                                Then you know he’s got his defender’s suit or wrist,
-                                no matter the size.<br><br>
-
-                                You know when <span class="poem-name">Steve</span> has him
-                                and he’s giving his all.<br>
-                                His wide eyes are screaming
-                                <span class="poem-emphasis">“just give me that damn ball!”</span><br>
-                                But when the pass isn’t quite there he just puts his head down<br>
-                                and swims down the pool with barely a frown.<br><br>
-
-                                They ended up with more lefties than a usual team.<br>
-                                And when they’re all in the pool it seems like a dream.<br>
-                                When there’s four of them playing on a 6-on-5.<br>
-                                The ball moves so fast, like bees in a hive.<br><br>
-
-                                <span class="poem-name">Hayden</span>, <span class="poem-name">Nico</span>,
-                                <span class="poem-name">Hilty</span>, and <span class="poem-name">Ernest</span>
-                                all want the ball in their hands,<br>
-                                and <span class="poem-name">Ernest</span> will definitely shoot
-                                if his girlfriend is in the stands.<br><br>
-
-                                And <span class="poem-name">Claire</span>,
-                                she sometimes swears like a sailor from the bench.<br>
-                                At a practice once she even got a yellow card from the
-                                <span class="poem-name">Gensh</span>.<br>
-                                At times she kinda sounds like a brute,<br>
-                                but she’s actually quite harmless and she’s just so darn cute.<br><br>
-
-                                <span class="poem-name">Addie</span>’s so talented in and out of the pool
-                                with skills galore,<br>
-                                The Renegades board always asks her to do so much more.<br><br>
-
-                                We have several great players who give of their time<br>
-                                to coach local teams some without earning a dime.<br><br>
-
-                                <span class="poem-name">Hayden</span> at Pitt,
-                                of course <span class="poem-name">Nikola</span> at W&amp;J,<br>
-                                here’s hoping someone (<span class="poem-name">Rob</span>)
-                                will take the reins at CMU and show them how to play.<br><br>
-
-                                To have all these teams connected with the Renegades
-                                is so incredibly cool.<br>
-                                Especially when we all come together and play in the same pool.<br><br>
-
-                                And the <span class="poem-name">Gensh</span> even found a girlfriend
-                                named <span class="poem-name">Annie</span><br>
-                                and he thinks she’s a ten out of ten.<br>
-                                She always asks him,
-                                “Are you going to water polo practice again?”<br><br>
-
-                                So by the end of the season the <span class="poem-name">Gensh</span>
-                                knew they could play.<br>
-                                He threw the ball in at practice and his sadness suddenly went away.<br><br>
-
-                                <span class="poem-emphasis">
-                                    Oh man could they play.<br>
-                                    Oh man could they fight.<br>
-                                    They loved to play hard.<br>
-                                    They loved to play tight.
-                                </span><br><br>
-
-                                They set perfect wings. They made perfect passes.<br>
-                                They made the teams they played against look like schmucks,
-                                and dumbasses.<br><br>
-
-                                To play like a Renegade you must be unique.<br>
-                                Unique isn’t always a big strong physique.<br><br>
-
-                                It mostly takes brains, strong legs and being aware,<br>
-                                of all your teammates in the pool over here and over there.<br><br>
-
-                                What makes this team great though is not your strong arms<br>
-                                and it’s not your great saves.<br>
-                                It’s not your great legs or surfing through all those waves.<br>
-                                It’s not all those great passes and setting perfect wings.<br>
-                                Or those counterattacks or any of those things.<br><br>
-
-                                <span class="poem-emphasis">
-                                    What really sets this team apart<br>
-                                    is your love for this game deep in your heart.
-                                </span><br>
-                                But that’s only part of what makes this team fun,<br>
-                                you’ve become one big family that welcomes everyone.<br><br>
-
-                                Whether you make lots of bad passes or always get burned,<br>
-                                get kicked out a lot or always get turned.<br>
-                                Complain about the refereeing or are always last in the pool.<br>
-                                As long as you come to play is what makes it all cool.<br><br>
-
-                                So during this holiday season, this season of love,<br>
-                                know that you are all blessed, you are blessed from above.<br>
-                                You have a <span class="poem-emphasis">Renegades family</span>
-                                that’ll always be here,<br>
-                                to drive you to practice and buy you a beer.<br><br>
-
-                                <span class="poem-name">Merry Christmas!</span>
-
-                            </div>
-
                         </td>
                     </tr>
-
-                    <!-- FOOTER -->
-
-                    <tr>
-                        <td style="background:#f2f2f2;padding:50px;border-top:1px solid #d7d7d7;">
-
-                            <table width="100%">
-                                <tr>
-
-                                    <td>
-
-                                        <div class="big-black">
-                                            Pittsburgh Renegades
-                                        </div>
-
-                                        <div class="event-details">
-                                            Three Rivers. One Team.
-                                        </div>
-                                        <a href="https://www.pittsburghwaterpolo.org/" class="button">
-                                            PLAY SOME POLO
-                                        </a>
-
-                                        <div class="event-details">
-                                            <a href="mailto:renegadespolo@gmail.com" style="color:#6f6f6f;">
-                                                renegadespolo@gmail.com
-                                            </a>
-                                        </div>
-
-                                        <div class="event-details footer">
-                                            Pittsburgh Renegades Water Polo • 2026–27 Season
-                                        </div>
-
-                                    </td>
-
-                                    <td width="140" align="right">
-
-                                        <div style="font-size:72px;font-weight:900;color:#d8ac2f;">
-                                            50
-                                        </div>
-
-                                        <div style="color:#777777;letter-spacing:2px;text-transform:uppercase;">
-                                            Years
-                                        </div>
-
-                                    </td>
-
-                                </tr>
-                            </table>
-
-                        </td>
-                    </tr>
-
                 </table>
-
             </td>
         </tr>
     </table>
-
 </body>
 
 </html>
